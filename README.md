@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0c10,50:0d1117,100:1c2333&height=110&section=header&text=&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0c10,50:0d1117,100:1c2333&height=110&section=header&text=&animation=fadeIn" width="100%" alt=""/>
 
 <br/>
 
@@ -23,13 +23,13 @@
 <br/>
 
 <p>
-<img src="https://img.shields.io/badge/Role-Software%20Developer-B7FF3C?style=flat-square&labelColor=0d1117&color=B7FF3C"/>
+<img src="https://img.shields.io/badge/Role-Software%20Developer-B7FF3C?style=flat-square&labelColor=0d1117&color=B7FF3C" alt="Role: Software Developer"/>
 &nbsp;
-<img src="https://img.shields.io/badge/Company-CTX--98%20Co.%2C%20Ltd-3fb950?style=flat-square&labelColor=0d1117&color=3fb950"/>
+<img src="https://img.shields.io/badge/Company-CTX--98%20Co.%2C%20Ltd-3fb950?style=flat-square&labelColor=0d1117&color=3fb950" alt="Company: CTX-98 Co., Ltd"/>
 &nbsp;
-<img src="https://img.shields.io/badge/Education-ITC%20Cambodia-98c379?style=flat-square&labelColor=0d1117&color=98c379"/>
+<img src="https://img.shields.io/badge/Education-ITC%20Cambodia-98c379?style=flat-square&labelColor=0d1117&color=98c379" alt="Education: ITC Cambodia"/>
 &nbsp;
-<img src="https://img.shields.io/badge/Location-Phnom%20Penh%2C%20Cambodia-58A6FF?style=flat-square&labelColor=0d1117&color=58A6FF"/>
+<img src="https://img.shields.io/badge/Location-Phnom%20Penh%2C%20Cambodia-58A6FF?style=flat-square&labelColor=0d1117&color=58A6FF" alt="Location: Phnom Penh, Cambodia"/>
 </p>
 
 <br/>
@@ -157,9 +157,9 @@
 **Software Developer** &nbsp;·&nbsp; CTX-98 Co., Ltd
 
 <p>
-<img src="https://img.shields.io/badge/Software%20Development-B7FF3C?style=flat-square&labelColor=0d1117&color=B7FF3C"/>
-<img src="https://img.shields.io/badge/Web%20Applications-3fb950?style=flat-square&labelColor=0d1117&color=3fb950"/>
-<img src="https://img.shields.io/badge/System%20Design-98c379?style=flat-square&labelColor=0d1117&color=98c379"/>
+<img src="https://img.shields.io/badge/Software%20Development-B7FF3C?style=flat-square&labelColor=0d1117&color=B7FF3C" alt="Software Development"/>
+<img src="https://img.shields.io/badge/Web%20Applications-3fb950?style=flat-square&labelColor=0d1117&color=3fb950" alt="Web Applications"/>
+<img src="https://img.shields.io/badge/System%20Design-98c379?style=flat-square&labelColor=0d1117&color=98c379" alt="System Design"/>
 </p>
 
 Building and maintaining software solutions and web applications, collaborating with cross-functional teams to deliver high-quality products in a production environment.
@@ -181,9 +181,9 @@ Building and maintaining software solutions and web applications, collaborating 
 **Full Stack Developer Intern** &nbsp;·&nbsp; KRU IT Solution
 
 <p>
-<img src="https://img.shields.io/badge/Full%20Stack-B7FF3C?style=flat-square&labelColor=0d1117&color=B7FF3C"/>
-<img src="https://img.shields.io/badge/REST%20API-3fb950?style=flat-square&labelColor=0d1117&color=3fb950"/>
-<img src="https://img.shields.io/badge/Database%20Design-98c379?style=flat-square&labelColor=0d1117&color=98c379"/>
+<img src="https://img.shields.io/badge/Full%20Stack-B7FF3C?style=flat-square&labelColor=0d1117&color=B7FF3C" alt="Full Stack"/>
+<img src="https://img.shields.io/badge/REST%20API-3fb950?style=flat-square&labelColor=0d1117&color=3fb950" alt="REST API"/>
+<img src="https://img.shields.io/badge/Database%20Design-98c379?style=flat-square&labelColor=0d1117&color=98c379" alt="Database Design"/>
 </p>
 
 Designed, developed, and maintained a Course Management System — implementing responsive UIs, RESTful APIs, database design, and authentication.
@@ -205,9 +205,9 @@ Designed, developed, and maintained a Course Management System — implementing 
 **Computer Science Student** &nbsp;·&nbsp; Institute of Technology of Cambodia
 
 <p>
-<img src="https://img.shields.io/badge/Algorithms-98c379?style=flat-square&labelColor=0d1117&color=98c379"/>
-<img src="https://img.shields.io/badge/OS%20Concepts-3fb950?style=flat-square&labelColor=0d1117&color=3fb950"/>
-<img src="https://img.shields.io/badge/Software%20Engineering-B7FF3C?style=flat-square&labelColor=0d1117&color=B7FF3C"/>
+<img src="https://img.shields.io/badge/Algorithms-98c379?style=flat-square&labelColor=0d1117&color=98c379" alt="Algorithms"/>
+<img src="https://img.shields.io/badge/OS%20Concepts-3fb950?style=flat-square&labelColor=0d1117&color=3fb950" alt="OS Concepts"/>
+<img src="https://img.shields.io/badge/Software%20Engineering-B7FF3C?style=flat-square&labelColor=0d1117&color=B7FF3C" alt="Software Engineering"/>
 </p>
 
 Studying computer science fundamentals, algorithms, operating systems, and software engineering — applying theory to real-world projects.
@@ -403,31 +403,31 @@ Technology evolves. I stay curious, stay sharp, and adapt — always building so
 <div align="center">
 
 <a href="https://rin-nairith.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
 &nbsp;
 <a href="https://rin-nairith-services.vercel.app">
-  <img src="https://img.shields.io/badge/Services-B7FF3C?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=vercel"/>
+  <img src="https://img.shields.io/badge/Services-B7FF3C?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=vercel" alt="Services"/>
 </a>
 &nbsp;
 <a href="https://github.com/RITH-1437">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/nairith-rin-4889933b3">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 &nbsp;
 <a href="https://t.me/rith1506">
-  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
 </a>
 &nbsp;
 <a href="https://web.facebook.com/nairith.rin.2025/">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
 </a>
 &nbsp;
 <a href="mailto:nairithrin143@gmail.com">
-  <img src="https://img.shields.io/badge/Email-3fb950?style=for-the-badge&labelColor=0d1117&color=3fb950&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-3fb950?style=for-the-badge&labelColor=0d1117&color=3fb950&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 </div>
@@ -436,7 +436,7 @@ Technology evolves. I stay curious, stay sharp, and adapt — always building so
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1c2333,50:0d1117,100:0a0c10&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1c2333,50:0d1117,100:0a0c10&height=100&section=footer" width="100%" alt=""/>
 
 <sub>
 

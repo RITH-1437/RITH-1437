@@ -1,3 +1,10 @@
+# OS / editor / local tooling
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
+tmp/
+.kilo/
 
 # --- Secrets: never commit (added by projects audit 2026-11-28) ---
 .env
