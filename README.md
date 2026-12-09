@@ -247,7 +247,7 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 **Vue.js · Laravel · MySQL · REST API · Share Links**
 
 [![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RITH-1437/gokh)
-[![Stars](https://img.shields.io/github/stars/RITH-1437/gokh?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/gokh/stargazers)
+[![Stars](https://img.shields.io/github/stars/RITH-1437/gokh?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/gokh)
 
 </td>
 <td width="50%" valign="top">
@@ -259,7 +259,7 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 **Laravel 13 · PostgreSQL · GitHub OAuth · AI Analysis · AWS**
 
 [![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RITH-1437/devscore-ai)
-[![Stars](https://img.shields.io/github/stars/RITH-1437/devscore-ai?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/devscore-ai/stargazers)
+[![Stars](https://img.shields.io/github/stars/RITH-1437/devscore-ai?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/devscore-ai)
 
 </td>
 </tr>
@@ -273,7 +273,7 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 **PHP · MVC · Docker · AWS EC2 · CI/CD**
 
 [![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RITH-1437/ZeroPing)
-[![Stars](https://img.shields.io/github/stars/RITH-1437/ZeroPing?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/ZeroPing/stargazers)
+[![Stars](https://img.shields.io/github/stars/RITH-1437/ZeroPing?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/ZeroPing)
 
 </td>
 <td width="50%" valign="top">
@@ -285,7 +285,7 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 **Laravel · PHP · AWS EC2 · Nginx · SSL/HTTPS**
 
 [![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RITH-1437/prompthub)
-[![Stars](https://img.shields.io/github/stars/RITH-1437/prompthub?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/prompthub/stargazers)
+[![Stars](https://img.shields.io/github/stars/RITH-1437/prompthub?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/prompthub)
 
 </td>
 </tr>
@@ -299,7 +299,7 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 **Spring Boot · MySQL · REST API · Telegram Bot**
 
 [![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RITH-1437/coffee_aroma_spring)
-[![Stars](https://img.shields.io/github/stars/RITH-1437/coffee_aroma_spring?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/coffee_aroma_spring/stargazers)
+[![Stars](https://img.shields.io/github/stars/RITH-1437/coffee_aroma_spring?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/coffee_aroma_spring)
 
 </td>
 <td width="50%" valign="top">
@@ -311,7 +311,7 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 **PHP · MySQL · AWS EC2 · SSL/HTTPS**
 
 [![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RITH-1437/todo_app)
-[![Stars](https://img.shields.io/github/stars/RITH-1437/todo_app?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/todo_app/stargazers)
+[![Stars](https://img.shields.io/github/stars/RITH-1437/todo_app?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/todo_app)
 
 </td>
 </tr>
