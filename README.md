@@ -136,7 +136,7 @@ Software developer with a passion for clean architecture, developer tooling, and
 </tr>
 <tr>
 <td align="center"><b>Database</b></td>
-<td><img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,firebase&theme=dark" height="44" alt="MySQL, PostgreSQL, Supabase, Firebase"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="44" alt="Oracle"/></td>
+<td><img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,firebase&theme=dark" height="44" alt="MySQL, PostgreSQL, Supabase, Firebase"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="44" alt="Oracle"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="44" alt="SQL Server"/></td>
 </tr>
 <tr>
 <td align="center"><b>Cloud &amp; DevOps</b></td>
