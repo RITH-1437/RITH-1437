@@ -144,7 +144,7 @@ Software developer with a passion for clean architecture, developer tooling, and
 </tr>
 <tr>
 <td align="center"><b>Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,postman&theme=dark" height="44" alt="Git, GitHub, Postman"/></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,vscode,bash,postman&theme=dark" height="44" alt="Git, GitHub, VS Code, Terminal, Postman"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" height="44" alt="Swagger"/></td>
 </tr>
 </table>
 
