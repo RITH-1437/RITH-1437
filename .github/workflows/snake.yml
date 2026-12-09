@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 */12 * * *"
 
+  # Regenerate right away when this workflow itself changes
+  push:
+    branches: [main]
+    paths: [".github/workflows/snake.yml"]
+
   workflow_dispatch:
 
 jobs:
@@ -16,8 +21,10 @@ jobs:
     steps:
       - uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: RITH-1437
-          outputs: dist/github-contribution-grid-snake.svg
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:

@@ -12,13 +12,17 @@
 
 <img src="./assets/name-ascii.svg" width="100%" alt="RIN NAIRITH"/>
 
-**Software Developer**
+**Software Developer** &nbsp;·&nbsp; CTX-98 Co., Ltd &nbsp;·&nbsp; Phnom Penh, Cambodia
 
 <sub><em>I build scalable web applications, open-source frameworks, and cloud-deployed systems.</em></sub>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=B7FF3C&center=true&vCenter=true&width=720&lines=Software+Developer+%40+CTX-98;Clean+Architecture+%26+System+Design;Founder+of+ZeroPing+PHP+Framework;AWS+%2B+Docker+%2B+CI%2FCD;Always+shipping+production+software." alt="Typing SVG" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=B7FF3C&center=true&vCenter=true&width=720&lines=Software+Developer+%40+CTX-98;Clean+Architecture+%26+System+Design;Founder+of+ZeroPing+PHP+Framework;AWS+%2B+Docker+%2B+CI%2FCD;Always+shipping+production+software." />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=2DA44E&center=true&vCenter=true&width=720&lines=Software+Developer+%40+CTX-98;Clean+Architecture+%26+System+Design;Founder+of+ZeroPing+PHP+Framework;AWS+%2B+Docker+%2B+CI%2FCD;Always+shipping+production+software." />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=2DA44E&center=true&vCenter=true&width=720&lines=Software+Developer+%40+CTX-98;Clean+Architecture+%26+System+Design;Founder+of+ZeroPing+PHP+Framework;AWS+%2B+Docker+%2B+CI%2FCD;Always+shipping+production+software." alt="Software Developer at CTX-98 · Clean Architecture & System Design · Founder of ZeroPing PHP Framework · AWS + Docker + CI/CD · Always shipping production software." />
+</picture>
 
 <br/>
 
@@ -32,7 +36,16 @@
 <img src="https://img.shields.io/badge/Location-Phnom%20Penh%2C%20Cambodia-58A6FF?style=flat-square&labelColor=0d1117&color=58A6FF" alt="Location: Phnom Penh, Cambodia"/>
 </p>
 
-<br/>
+<sub>
+<a href="#about">About</a> &nbsp;·&nbsp;
+<a href="#stack">Stack</a> &nbsp;·&nbsp;
+<a href="#experience">Experience</a> &nbsp;·&nbsp;
+<a href="#projects">Projects</a> &nbsp;·&nbsp;
+<a href="#analytics">Analytics</a> &nbsp;·&nbsp;
+<a href="#connect">Connect</a>
+</sub>
+
+<br/><br/>
 
 </div>
 
@@ -40,43 +53,58 @@
 <!--                        ABOUT ME SECTION                       -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
+<a name="about"></a>
+
 ## 👨‍💻 &nbsp;About Me
 
-<div align="center">
+Software developer with a passion for clean architecture, developer tooling, and shipping production-ready software. I study Computer Science at the **Institute of Technology of Cambodia** (2023–present) and build web applications, RESTful APIs, cloud deployments, and developer tools.
 
-**Software Developer** at **CTX-98 Co., Ltd** &nbsp;·&nbsp; Phnom Penh, Cambodia
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<sub>Software developer with a passion for clean architecture, developer tooling, and shipping production-ready software.</sub>
+**🔨 Currently Building**
 
-</div>
+- Enterprise web applications at CTX-98
+- Open-source developer tooling
+- Cloud-deployed systems on AWS + Docker + Nginx
+- Production-ready full-stack products
 
-> **Profile**
->
-> - **Name:** RIN Nairith
-> - **Education:** Institute of Technology of Cambodia — Computer Science (2023–Present)
-> - **Location:** Phnom Penh, Cambodia
-> - **Focus:** Web applications, RESTful APIs, cloud deployments, and developer tools
+</td>
+<td width="50%" valign="top">
 
-> **Currently Building**
->
-> - Enterprise web applications at CTX-98
-> - Open-source developer tooling
-> - Cloud-deployed systems on AWS + Docker + Nginx
-> - Production-ready full-stack products
+**🧱 Engineering Style**
 
-> **Engineering Style**
->
-> - Clean architecture with clear boundaries
-> - RESTful API design and relational database modeling
-> - CI/CD pipelines and reliable production deployments
-> - Code organized for the engineer who reads it next
+- Clean architecture with clear boundaries
+- RESTful API design and relational database modeling
+- CI/CD pipelines and reliable production deployments
+- Code organized for the engineer who reads it next
 
-> **Next Up**
->
-> - System design & distributed systems
-> - Cloud-native infrastructure
-> - Software architecture at scale
-> - More open-source tooling
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🎯 Next Up**
+
+- System design & distributed systems
+- Cloud-native infrastructure
+- Software architecture at scale
+- More open-source tooling
+
+</td>
+<td width="50%" valign="top">
+
+**📌 Quick Facts**
+
+- **Name:** RIN Nairith
+- **Based in:** Phnom Penh, Cambodia 🇰🇭
+- **Focus:** Web apps, APIs, cloud, dev tools
+- **Open to:** Collaboration & freelance work — see [Services](https://rin-nairith-services.vercel.app)
+
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -84,52 +112,34 @@
 <!--                     TECH ARSENAL SECTION                      -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
+<a name="stack"></a>
+
 ## 🛠️ &nbsp;Tech Arsenal
 
 <div align="center">
 
-**Frontend**
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="38" alt="HTML5"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="38" alt="CSS3"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="38" alt="JavaScript"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" height="38" alt="Vue.js"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" height="38" alt="Bootstrap"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="38" alt="Tailwind CSS"/>
-</p>
-
-**Backend**
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" height="38" alt="PHP"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" height="38" alt="Laravel"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="38" alt="Java"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height="38" alt="Spring Boot"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" height="38" alt="C#"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" height="38" alt=".NET"/>
-</p>
-
-**Database**
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="38" alt="MySQL"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="38" alt="PostgreSQL"/>
-</p>
-
-**Cloud & DevOps**
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="38" alt="AWS"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="38" alt="Docker"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" height="38" alt="Nginx"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="38" alt="Linux"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="38" alt="GitHub Actions"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" height="38" alt="Vercel"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" height="38" alt="Postman"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="38" alt="Git"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" height="38" alt="GitHub"/>
-</p>
+<table>
+<tr>
+<td align="center" width="140"><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=html,css,js,vue,bootstrap,tailwind&theme=dark&perline=6" height="44" alt="HTML5, CSS3, JavaScript, Vue.js, Bootstrap, Tailwind CSS"/></td>
+</tr>
+<tr>
+<td align="center"><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=php,laravel,java,spring,cs,dotnet&theme=dark&perline=6" height="44" alt="PHP, Laravel, Java, Spring Boot, C#, .NET"/></td>
+</tr>
+<tr>
+<td align="center"><b>Database</b></td>
+<td><img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" height="44" alt="MySQL, PostgreSQL"/></td>
+</tr>
+<tr>
+<td align="center"><b>Cloud &amp; DevOps</b></td>
+<td><img src="https://skillicons.dev/icons?i=aws,docker,nginx,linux,githubactions,vercel&theme=dark&perline=6" height="44" alt="AWS, Docker, Nginx, Linux, GitHub Actions, Vercel"/></td>
+</tr>
+<tr>
+<td align="center"><b>Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,postman&theme=dark" height="44" alt="Git, GitHub, Postman"/></td>
+</tr>
+</table>
 
 </div>
 
@@ -139,17 +149,16 @@
 <!--                      EXPERIENCE SECTION                       -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
+<a name="experience"></a>
+
 ## 💼 &nbsp;Experience
 
 <table>
 <tr>
-<td width="12%" align="center" valign="top">
+<td width="16%" align="center" valign="top">
 <br/>
 <b>2026</b><br/>
 <sub>Present</sub>
-</td>
-<td width="2%" align="center" valign="top">
-<br/>│
 </td>
 <td valign="top">
 <br/>
@@ -167,13 +176,10 @@ Building and maintaining software solutions and web applications, collaborating 
 </td>
 </tr>
 <tr>
-<td width="12%" align="center" valign="top">
+<td width="16%" align="center" valign="top">
 <br/>
-<b>2024</b><br/>
-<sub>Nov – Feb 2025</sub>
-</td>
-<td width="2%" align="center" valign="top">
-<br/>│
+<b>2024 – 2025</b><br/>
+<sub>Nov 2024 – Feb 2025</sub>
 </td>
 <td valign="top">
 <br/>
@@ -191,13 +197,10 @@ Designed, developed, and maintained a Course Management System — implementing 
 </td>
 </tr>
 <tr>
-<td width="12%" align="center" valign="top">
+<td width="16%" align="center" valign="top">
 <br/>
 <b>2023</b><br/>
 <sub>Present</sub>
-</td>
-<td width="2%" align="center" valign="top">
-<br/>│
 </td>
 <td valign="top">
 <br/>
@@ -222,6 +225,8 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 <!--                   FEATURED PROJECTS SECTION                   -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
+<a name="projects"></a>
+
 ## 🌟 &nbsp;Featured Projects
 
 <table>
@@ -235,6 +240,7 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 **Vue.js · Laravel · MySQL · REST API · Share Links**
 
 [![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RITH-1437/gokh)
+[![Stars](https://img.shields.io/github/stars/RITH-1437/gokh?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/gokh/stargazers)
 
 </td>
 <td width="50%" valign="top">
@@ -246,6 +252,7 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 **Laravel 13 · PostgreSQL · GitHub OAuth · AI Analysis · AWS**
 
 [![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RITH-1437/devscore-ai)
+[![Stars](https://img.shields.io/github/stars/RITH-1437/devscore-ai?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/devscore-ai/stargazers)
 
 </td>
 </tr>
@@ -259,6 +266,7 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 **PHP · MVC · Docker · AWS EC2 · CI/CD**
 
 [![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RITH-1437/ZeroPing)
+[![Stars](https://img.shields.io/github/stars/RITH-1437/ZeroPing?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/ZeroPing/stargazers)
 
 </td>
 <td width="50%" valign="top">
@@ -270,6 +278,7 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 **Laravel · PHP · AWS EC2 · Nginx · SSL/HTTPS**
 
 [![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RITH-1437/prompthub)
+[![Stars](https://img.shields.io/github/stars/RITH-1437/prompthub?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/prompthub/stargazers)
 
 </td>
 </tr>
@@ -283,6 +292,7 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 **Spring Boot · MySQL · REST API · Telegram Bot**
 
 [![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RITH-1437/coffee_aroma_spring)
+[![Stars](https://img.shields.io/github/stars/RITH-1437/coffee_aroma_spring?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/coffee_aroma_spring/stargazers)
 
 </td>
 <td width="50%" valign="top">
@@ -294,10 +304,15 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 **PHP · MySQL · AWS EC2 · SSL/HTTPS**
 
 [![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RITH-1437/todo_app)
+[![Stars](https://img.shields.io/github/stars/RITH-1437/todo_app?style=for-the-badge&labelColor=0d1117&color=B7FF3C&logo=github)](https://github.com/RITH-1437/todo_app/stargazers)
 
 </td>
 </tr>
 </table>
+
+<div align="center">
+<sub>More on my <a href="https://github.com/RITH-1437?tab=repositories">repositories page</a> and <a href="https://rin-nairith.vercel.app">portfolio</a>.</sub>
+</div>
 
 <br/>
 
@@ -354,26 +369,48 @@ Technology evolves. I stay curious, stay sharp, and adapt — always building so
 <!--                    GITHUB ANALYTICS SECTION                   -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
+<a name="analytics"></a>
+
 ## 📊 &nbsp;GitHub Analytics
 
 <div align="center">
 
-<sub>Live profile signals, contribution history, language mix, and activity trends.</sub>
+<sub>Live profile signals, contribution history, language mix, and activity trends — every card follows your light/dark theme.</sub>
 
-<br/>
+<br/><br/>
 
-<img src="https://github-stats-extended.vercel.app/api?username=RITH-1437&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github&cache_seconds=21600" width="420" alt="RITH-1437 GitHub Stats" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=RITH-1437&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github&cache_seconds=21600" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=RITH-1437&show_icons=true&theme=default&hide_border=true&include_all_commits=true&rank_icon=github&cache_seconds=21600" />
+  <img src="https://github-stats-extended.vercel.app/api?username=RITH-1437&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github&cache_seconds=21600" width="420" alt="RITH-1437 GitHub Stats" />
+</picture>
 &nbsp;
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=RITH-1437&layout=compact&theme=github_dark&hide_border=true&langs_count=8&card_width=420&cache_seconds=21600" width="420" alt="RITH-1437 Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=RITH-1437&theme=github-dark&hide_border=true&border_radius=8" width="520" alt="RITH-1437 GitHub Streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=RITH-1437&layout=compact&theme=github_dark&hide_border=true&langs_count=8&card_width=420&cache_seconds=21600" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=RITH-1437&layout=compact&theme=default&hide_border=true&langs_count=8&card_width=420&cache_seconds=21600" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=RITH-1437&layout=compact&theme=github_dark&hide_border=true&langs_count=8&card_width=420&cache_seconds=21600" width="420" alt="RITH-1437 Top Languages" />
+</picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=RITH-1437&theme=github-dark&hide_border=true&border_radius=8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=RITH-1437&theme=default&hide_border=true&border_radius=8" />
+  <img src="https://streak-stats.demolab.com?user=RITH-1437&theme=github-dark&hide_border=true&border_radius=8" width="520" alt="RITH-1437 GitHub Streak" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-3d-contrib/profile-night-green.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-3d-contrib/profile-green-animate.svg" />
+  <img src="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-3d-contrib/profile-green-animate.svg" width="100%" alt="RITH-1437 3D Contribution Graph" />
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output/github-contribution-grid-snake.svg" />
   <img src="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output/github-contribution-grid-snake.svg" width="100%" alt="RITH-1437 Contribution Snake Animation" />
 </picture>
@@ -386,10 +423,6 @@ Technology evolves. I stay curious, stay sharp, and adapt — always building so
   <img src="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/pacman-contribution-graph.svg" width="100%" alt="RITH-1437 Pac-Man Contribution Animation" />
 </picture>
 
-<br/>
-
-<img src="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-3d-contrib/profile-green-animate.svg" width="100%" alt="RITH-1437 3D Contribution Graph" />
-
 </div>
 
 <br/>
@@ -397,6 +430,8 @@ Technology evolves. I stay curious, stay sharp, and adapt — always building so
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--                    CONNECT & FOOTER SECTION                    -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
+
+<a name="connect"></a>
 
 ## 🌐 &nbsp;Let's Connect
 
