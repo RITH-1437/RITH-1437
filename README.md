@@ -44,6 +44,7 @@
 <a href="#experience">Experience</a> &nbsp;·&nbsp;
 <a href="#projects">Projects</a> &nbsp;·&nbsp;
 <a href="#analytics">Analytics</a> &nbsp;·&nbsp;
+<a href="#arcade">Arcade</a> &nbsp;·&nbsp;
 <a href="#connect">Connect</a>
 </sub>
 
@@ -127,7 +128,11 @@ Software developer with a passion for clean architecture, developer tooling, and
 </tr>
 <tr>
 <td align="center"><b>Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=php,laravel,java,spring,cs,dotnet&theme=dark&perline=6" height="44" alt="PHP, Laravel, Java, Spring Boot, C#, .NET"/></td>
+<td><img src="https://skillicons.dev/icons?i=php,laravel,java,spring,cs,dotnet,python&theme=dark&perline=7" height="44" alt="PHP, Laravel, Java, Spring Boot, C#, .NET, Python"/></td>
+</tr>
+<tr>
+<td align="center"><b>Mobile</b></td>
+<td><img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" height="44" alt="Flutter, Dart"/></td>
 </tr>
 <tr>
 <td align="center"><b>Database</b></td>
@@ -312,6 +317,20 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 </tr>
 </table>
 
+### 🗂️ &nbsp;More Projects
+
+| Project | What it does | Stack | Links |
+| :-- | :-- | :-- | :-- |
+| 🎓 **CCOP** | Centralizes career opportunities in Cambodia — jobs, internships, scholarships, and training — to discover, bookmark, and apply | TypeScript · PHP | [Repo](https://github.com/RITH-1437/CCOP) · [Live](https://frontend-pi-sage-42.vercel.app) |
+| 🖥️ **TwinTech** | Computer inventory and service management with asset tracking, maintenance workflows, RBAC, and analytics | PHP · TypeScript · PostgreSQL | [Repo](https://github.com/RITH-1437/twintech) |
+| 👔 **VALOR** | AI-powered men's fashion e-commerce platform | Flutter · Dart · Laravel | [Repo](https://github.com/RITH-1437/valor) |
+| 📝 **Notes App** | Full-stack notes application | ASP.NET Core · Vue 3 · TypeScript · Dapper · SQL Server | [Repo](https://github.com/RITH-1437/notes-app) |
+| 🏫 **EduCore** | University digital administration platform | Laravel · Vue.js | [Repo](https://github.com/RITH-1437/educore) |
+| 🤖 **Omni Academic Agent** | Async Telegram supergroup bot for course management, thread-aware LLM help, and document parsing | Python · Docker | [Repo](https://github.com/RITH-1437/omni-academic-telegram-agent) |
+| 🏞️ **Terrain Rental** | Terrain rental management system with REST APIs and tests | Spring Boot · MySQL · JPA · Docker | [Repo](https://github.com/RITH-1437/terrain-rental) |
+| ✨ **Motion Lab** | Creative-tech lab for 3D animations, WebGL effects, particles, and motion experiments | TypeScript · WebGL | [Repo](https://github.com/RITH-1437/motion-lab) · [Live](https://motion-lab-lyart.vercel.app) |
+| ♟️ **Chess with AI** | Browser chess with drag-and-drop, full rule enforcement, and an AI opponent | JavaScript · HTML · CSS | [Repo](https://github.com/RITH-1437/chess-with-ai) |
+
 <div align="center">
 <sub>More on my <a href="https://github.com/RITH-1437?tab=repositories">repositories page</a> and <a href="https://rin-nairith.vercel.app">portfolio</a>.</sub>
 </div>
@@ -377,7 +396,7 @@ Technology evolves. I stay curious, stay sharp, and adapt — always building so
 
 <div align="center">
 
-<sub>Live profile signals, contribution history, language mix, and activity trends — every card follows your light/dark theme.</sub>
+<sub>Live profile signals, language mix, and activity trends — every card follows your light/dark theme.</sub>
 
 <br/><br/>
 
@@ -427,7 +446,33 @@ Technology evolves. I stay curious, stay sharp, and adapt — always building so
   <img src="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-3d-contrib/profile-green-animate.svg" width="100%" alt="RITH-1437 3D Contribution Graph" />
 </picture>
 
+</div>
+
 <br/>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                  CONTRIBUTION ARCADE SECTION                   -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<a name="arcade"></a>
+
+## 🕹️ &nbsp;Contribution Arcade
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" height="56" alt="Pikachu"/>
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/6.gif" height="56" alt="Charizard"/>
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/150.gif" height="56" alt="Mewtwo"/>
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/448.gif" height="56" alt="Lucario"/>
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif" height="56" alt="Gengar"/>
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/133.gif" height="56" alt="Eevee"/>
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/249.gif" height="56" alt="Lugia"/>
+
+<sub>My real contribution graph, replayed as classic arcade games. Regenerated daily by GitHub Actions.</sub>
+
+<br/><br/>
+
+<b>🐍 Snake</b><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output/github-contribution-grid-snake-dark.svg" />
@@ -437,10 +482,62 @@ Technology evolves. I stay curious, stay sharp, and adapt — always building so
 
 <br/>
 
+<b>👻 Pac-Man</b><br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/pacman-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/pacman-contribution-graph.svg" />
   <img src="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/pacman-contribution-graph.svg" width="100%" alt="RITH-1437 Pac-Man Contribution Animation" />
+</picture>
+
+<br/>
+
+<b>🧱 Breakout</b><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/breakout-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/breakout-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/breakout-contribution-graph.svg" width="100%" alt="RITH-1437 Breakout Contribution Animation" />
+</picture>
+
+<br/>
+
+<b>🚀 Galaga</b><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/galaga-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/galaga-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/galaga-contribution-graph.svg" width="100%" alt="RITH-1437 Galaga Contribution Animation" />
+</picture>
+
+<br/>
+
+<b>🫧 Puzzle Bobble</b><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/puzzle-bobble-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/puzzle-bobble-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/puzzle-bobble-contribution-graph.svg" width="100%" alt="RITH-1437 Puzzle Bobble Contribution Animation" />
+</picture>
+
+<br/>
+
+<b>💣 Bomberman</b><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/bomberman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/bomberman-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/bomberman-contribution-graph.svg" width="100%" alt="RITH-1437 Bomberman Contribution Animation" />
+</picture>
+
+<br/>
+
+<b>🚩 Minesweeper</b><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/minesweeper-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/minesweeper-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/minesweeper-contribution-graph.svg" width="100%" alt="RITH-1437 Minesweeper Contribution Animation" />
 </picture>
 
 </div>
