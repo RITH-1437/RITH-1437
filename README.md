@@ -468,7 +468,7 @@ Technology evolves. I stay curious, stay sharp, and adapt — always building so
 <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/133.gif" height="56" alt="Eevee"/>
 <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/249.gif" height="56" alt="Lugia"/>
 
-<sub>My real contribution graph, replayed as classic arcade games. Regenerated daily by GitHub Actions.</sub>
+<sub>My real contribution graph, replayed as arcade games, a Sudoku, and the Game of Life. Regenerated daily by GitHub Actions.</sub>
 
 <br/><br/>
 
@@ -538,6 +538,36 @@ Technology evolves. I stay curious, stay sharp, and adapt — always building so
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/minesweeper-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/minesweeper-contribution-graph.svg" />
   <img src="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/minesweeper-contribution-graph.svg" width="100%" alt="RITH-1437 Minesweeper Contribution Animation" />
+</picture>
+
+<br/>
+
+<b>🟪 Tetris</b><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/tetris-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/tetris-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/tetris-contribution-graph.svg" width="100%" alt="RITH-1437 Tetris Contribution Animation" />
+</picture>
+
+<br/><br/>
+
+<b>🧩 Sudoku</b> &nbsp;<sub>— my last 81 days: coding days are the clues, the rest get solved</sub><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/sudoku-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/sudoku-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/sudoku-contribution-graph.svg" width="420" alt="RITH-1437 Contribution Sudoku: coding days from the last 81 days are the clues, and the remaining cells are solved one by one" />
+</picture>
+
+<br/><br/>
+
+<b>🧬 Game of Life</b> &nbsp;<sub>— my year of contributions evolving under Conway's rules</sub><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/life-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/life-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/life-contribution-graph.svg" width="100%" alt="RITH-1437 Contribution Game of Life: the past year of contributions evolving under Conway's rules" />
 </picture>
 
 </div>
