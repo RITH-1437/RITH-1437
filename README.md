@@ -103,7 +103,7 @@ Software developer with a passion for clean architecture, developer tooling, and
 - **Name:** RIN Nairith
 - **Based in:** Phnom Penh, Cambodia 🇰🇭
 - **Focus:** Web apps, APIs, cloud, dev tools
-- **Open to:** Collaboration & freelance work — see [Services](https://rin-nairith-services.vercel.app)
+- **Open to:** Collaboration & freelance work (see [Services](https://rin-nairith-services.vercel.app))
 
 </td>
 </tr>
@@ -199,7 +199,7 @@ Building and maintaining software solutions and web applications, collaborating 
 <img src="https://img.shields.io/badge/Database%20Design-98c379?style=flat-square&labelColor=0d1117&color=98c379" alt="Database Design"/>
 </p>
 
-Designed, developed, and maintained a Course Management System — implementing responsive UIs, RESTful APIs, database design, and authentication.
+Designed, developed, and maintained a Course Management System, implementing responsive UIs, RESTful APIs, database design, and authentication.
 
 </td>
 </tr>
@@ -220,7 +220,7 @@ Designed, developed, and maintained a Course Management System — implementing 
 <img src="https://img.shields.io/badge/Software%20Engineering-B7FF3C?style=flat-square&labelColor=0d1117&color=B7FF3C" alt="Software Engineering"/>
 </p>
 
-Studying computer science fundamentals, algorithms, operating systems, and software engineering — applying theory to real-world projects.
+Studying computer science fundamentals, algorithms, operating systems, and software engineering, applying theory to real-world projects.
 
 </td>
 </tr>
@@ -242,7 +242,7 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 
 ### 🧭 GoKH &nbsp;`⭐ Featured`
 
-> Cambodia-focused collaborative trip-planning product with a modern UI/UX — plan destinations, travelers, budget, and day-by-day itineraries together.
+> Cambodia-focused collaborative trip-planning product with a modern UI/UX: plan destinations, travelers, budget, and day-by-day itineraries together.
 
 **Vue.js · Laravel · MySQL · REST API · Share Links**
 
@@ -254,7 +254,7 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 
 ### 📊 GitRadar
 
-> AI-powered GitHub portfolio analysis platform — analyzes repositories and development activity into a scored portfolio with actionable insights.
+> AI-powered GitHub portfolio analysis platform that analyzes repositories and development activity into a scored portfolio with actionable insights.
 
 **Laravel 13 · PostgreSQL · GitHub OAuth · AI Analysis · AWS**
 
@@ -321,7 +321,7 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 
 | Project | What it does | Stack | Links |
 | :-- | :-- | :-- | :-- |
-| 🎓 **CCOP** | Centralizes career opportunities in Cambodia — jobs, internships, scholarships, and training — to discover, bookmark, and apply | TypeScript · PHP | [Repo](https://github.com/RITH-1437/CCOP) · [Live](https://frontend-pi-sage-42.vercel.app) |
+| 🎓 **CCOP** | Centralizes career opportunities in Cambodia (jobs, internships, scholarships, and training) to discover, bookmark, and apply | TypeScript · PHP | [Repo](https://github.com/RITH-1437/CCOP) · [Live](https://frontend-pi-sage-42.vercel.app) |
 | 🖥️ **TwinTech** | Computer inventory and service management with asset tracking, maintenance workflows, RBAC, and analytics | PHP · TypeScript · PostgreSQL | [Repo](https://github.com/RITH-1437/twintech) |
 | 👔 **VALOR** | AI-powered men's fashion e-commerce platform | Flutter · Dart · Laravel | [Repo](https://github.com/RITH-1437/valor) |
 | 📝 **Notes App** | Full-stack notes application | ASP.NET Core · Vue 3 · TypeScript · Dapper · SQL Server | [Repo](https://github.com/RITH-1437/notes-app) |
@@ -345,7 +345,7 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 
 <div align="center">
 
-*`"Software should solve problems — not create them."`*
+*`"Software should solve problems, not create them."`*
 
 </div>
 
@@ -357,7 +357,7 @@ Studying computer science fundamentals, algorithms, operating systems, and softw
 
 **🏗️ Clean Architecture**
 
-I design systems with clear boundaries. Separation of concerns is not optional — it's the foundation.
+I design systems with clear boundaries. Separation of concerns is not optional. It's the foundation.
 
 </td>
 <td width="25%" align="center" valign="top">
@@ -371,14 +371,14 @@ The best solution is usually the simplest one that still works at scale. Complex
 
 **⚡ Maintainability**
 
-I write code for the developer who reads it six months later — often myself.
+I write code for the developer who reads it six months later, often myself.
 
 </td>
 <td width="25%" align="center" valign="top">
 
 **📈 Continuous Learning**
 
-Technology evolves. I stay curious, stay sharp, and adapt — always building something better than yesterday.
+Technology evolves. I stay curious, stay sharp, and adapt, always building something better than yesterday.
 
 </td>
 </tr>
@@ -396,7 +396,7 @@ Technology evolves. I stay curious, stay sharp, and adapt — always building so
 
 <div align="center">
 
-<sub>Live profile signals, language mix, and activity trends — every card follows your light/dark theme.</sub>
+<sub>Live profile signals, language mix, and activity trends. Every card follows your light/dark theme.</sub>
 
 <br/><br/>
 
@@ -552,7 +552,7 @@ Technology evolves. I stay curious, stay sharp, and adapt — always building so
 
 <br/><br/>
 
-<b>🧩 Sudoku</b> &nbsp;<sub>— my last 81 days: coding days are the clues, the rest get solved</sub><br/>
+<b>🧩 Sudoku</b> &nbsp;<sub>· my last 81 days: coding days are the clues, the rest get solved</sub><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/sudoku-contribution-graph-dark.svg" />
@@ -562,7 +562,7 @@ Technology evolves. I stay curious, stay sharp, and adapt — always building so
 
 <br/><br/>
 
-<b>🧬 Game of Life</b> &nbsp;<sub>— my year of contributions evolving under Conway's rules</sub><br/>
+<b>🧬 Game of Life</b> &nbsp;<sub>· my year of contributions evolving under Conway's rules</sub><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RITH-1437/RITH-1437/output-pacman/life-contribution-graph-dark.svg" />
