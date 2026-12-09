@@ -1,4 +1,4 @@
-name: Generate Pac-Man
+name: Generate Arcade Games
 
 on:
   schedule:
@@ -24,13 +24,13 @@ jobs:
       contents: write
 
     steps:
-      - name: Generate Pac-Man contribution SVG
+      - name: Generate Arcade Games contribution SVG
         uses: abozanona/pacman-contribution-graph@v5.3.2
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: pacman
+          games: pacman,breakout,galaga,puzzle-bobble,bomberman,minesweeper
 
-      - name: Push Pac-Man SVG to output-pacman branch
+      - name: Push arcade SVGs to output-pacman branch
         uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output-pacman
