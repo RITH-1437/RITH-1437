@@ -34,6 +34,8 @@
 <img src="https://img.shields.io/badge/Education-ITC%20Cambodia-98c379?style=flat-square&labelColor=0d1117&color=98c379" alt="Education: ITC Cambodia"/>
 &nbsp;
 <img src="https://img.shields.io/badge/Location-Phnom%20Penh%2C%20Cambodia-58A6FF?style=flat-square&labelColor=0d1117&color=58A6FF" alt="Location: Phnom Penh, Cambodia"/>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=RITH-1437&style=flat-square&color=B7FF3C&label=Profile+views" alt="Profile views"/>
 </p>
 
 <sub>
@@ -121,7 +123,7 @@ Software developer with a passion for clean architecture, developer tooling, and
 <table>
 <tr>
 <td align="center" width="140"><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=html,css,js,vue,bootstrap,tailwind&theme=dark&perline=6" height="44" alt="HTML5, CSS3, JavaScript, Vue.js, Bootstrap, Tailwind CSS"/></td>
+<td><img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,bootstrap,tailwind&theme=dark&perline=7" height="44" alt="HTML5, CSS3, JavaScript, TypeScript, Vue.js, Bootstrap, Tailwind CSS"/></td>
 </tr>
 <tr>
 <td align="center"><b>Backend</b></td>
@@ -397,6 +399,24 @@ Technology evolves. I stay curious, stay sharp, and adapt — always building so
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=RITH-1437&theme=github-dark&hide_border=true&border_radius=8" />
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=RITH-1437&theme=default&hide_border=true&border_radius=8" />
   <img src="https://streak-stats.demolab.com?user=RITH-1437&theme=github-dark&hide_border=true&border_radius=8" width="520" alt="RITH-1437 GitHub Streak" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RITH-1437&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RITH-1437&theme=github" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RITH-1437&theme=github_dark" height="165" alt="RITH-1437 Top Languages by Repo" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RITH-1437&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RITH-1437&theme=github" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RITH-1437&theme=github_dark" height="165" alt="RITH-1437 Top Languages by Commit" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=RITH-1437&theme=github_dark&utcOffset=7" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=RITH-1437&theme=github&utcOffset=7" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=RITH-1437&theme=github_dark&utcOffset=7" height="165" alt="RITH-1437 Commits by Hour (UTC+7)" />
 </picture>
 
 <br/><br/>

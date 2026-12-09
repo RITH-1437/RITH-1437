@@ -1,0 +1,12 @@
+version: 2
+updates:
+  # Keep the profile workflows' actions up to date (weekly PRs)
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    ignore:
+      # Pinned on purpose to v5.3.2 (see commit 75f9af4)
+      - dependency-name: abozanona/pacman-contribution-graph
+    commit-message:
+      prefix: ci

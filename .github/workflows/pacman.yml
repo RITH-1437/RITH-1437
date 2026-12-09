@@ -4,11 +4,21 @@ on:
   schedule:
     - cron: "0 3 * * *"
 
+  # Regenerate right away when this workflow itself changes
+  push:
+    branches: [main]
+    paths: [".github/workflows/pacman.yml"]
+
   workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: true
 
 jobs:
   pacman:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     permissions:
       contents: write
@@ -21,7 +31,7 @@ jobs:
           games: pacman
 
       - name: Push Pac-Man SVG to output-pacman branch
-        uses: crazy-max/ghaction-github-pages@v4
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output-pacman
           build_dir: dist
